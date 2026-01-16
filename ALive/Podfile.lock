@@ -1,0 +1,32 @@
+PODS:
+  - Alamofire (5.10.2)
+  - SmartCodable (5.1.7):
+    - SmartCodable/Core (= 5.1.7)
+  - SmartCodable/Core (5.1.7)
+  - SnapKit (5.7.1)
+  - SVProgressHUD (2.3.1):
+    - SVProgressHUD/Core (= 2.3.1)
+  - SVProgressHUD/Core (2.3.1)
+
+DEPENDENCIES:
+  - Alamofire
+  - SmartCodable
+  - SnapKit
+  - SVProgressHUD
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - SmartCodable
+    - SnapKit
+    - SVProgressHUD
+
+SPEC CHECKSUMS:
+  Alamofire: 7193b3b92c74a07f85569e1a6c4f4237291e7496
+  SmartCodable: e4d5004b5454867978041818a86c648150f30575
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+  SVProgressHUD: 4837c74bdfe2e51e8821c397825996a8d7de6e22
+
+PODFILE CHECKSUM: 1f153aa2af173778030712810f35ed2118c0919a
+
+COCOAPODS: 1.16.2
